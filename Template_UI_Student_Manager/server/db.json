@@ -1,0 +1,16 @@
+{
+  "student": [
+    {
+      "id": "18",
+      "name": "hai dung",
+      "age": 18,
+      "grade": "18"
+    },
+    {
+      "id": "3",
+      "name": "6",
+      "age": 18,
+      "grade": "9"
+    }
+  ]
+}
